@@ -1,2 +1,4 @@
-# gerador-copy-natal-ano-novo-queima-estoque-pix-2027
-Gerador Grátis de Copy Promoção Fim de Ano &amp; Queima de Estoque no PIX + Divulgação R$ 9,90 (@DivulgaTurboBRBot)
+# Gerador Grátis de Copy Promoção Fim de Ano & Queima de Estoque no PIX + Divulgação R$ 9,90 (@DivulgaTurboBRBot)
+
+- 🌐 **Live Tool:** https://jr-fernando.github.io/gerador-copy-natal-ano-novo-queima-estoque-pix-2027/
+- 🟢 **21 Telegram AI Bots:** https://jr-fernando.github.io/viral-ai-tiktok-hub/central-21-bots-ia-gratis-telegram-2027.html
